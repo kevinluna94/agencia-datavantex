@@ -1,33 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url>
-    <loc>https://www.datavantex-agencia.com/</loc>
-  </url>
-  <url>
-    <loc>https://www.datavantex-agencia.com/landing.html</loc>
-  </url>
-  <url>
-    <loc>https://www.datavantex-agencia.com/desarrollo-web.html</loc>
-  </url>
-  <url>
-    <loc>https://www.datavantex-agencia.com/sistemas-comerciales.html</loc>
-  </url>
-  <url>
-    <loc>https://www.datavantex-agencia.com/automatizacion-ia.html</loc>
-  </url>
-  <url>
-    <loc>https://www.datavantex-agencia.com/datos-dashboards.html</loc>
-  </url>
-  <url>
-    <loc>https://www.datavantex-agencia.com/paid-media.html</loc>
-  </url>
-  <url>
-    <loc>https://www.datavantex-agencia.com/about.html</loc>
-  </url>
-  <url>
-    <loc>https://www.datavantex-agencia.com/contact.html</loc>
-  </url>
-  <url>
-    <loc>https://www.datavantex-agencia.com/soluciones-integrales.html</loc>
-  </url>
+  <url><loc>https://www.datavantex-agencia.com/</loc></url>
+  <url><loc>https://www.datavantex-agencia.com/trabajos.html</loc></url>
+  <url><loc>https://www.datavantex-agencia.com/contact.html</loc></url>
 </urlset>

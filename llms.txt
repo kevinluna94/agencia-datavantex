@@ -7,23 +7,25 @@ Este archivo es un resumen opcional del contenido público. No es un requisito d
 ## Sitio principal
 
 - [Inicio](https://www.datavantex-agencia.com/): descripción general, metodología, equipo, proyectos y preguntas frecuentes.
-- [Soluciones](https://www.datavantex-agencia.com/landing.html): catálogo de servicios, proyectos, tecnologías y modalidades de trabajo.
-- [Soluciones integrales](https://www.datavantex-agencia.com/soluciones-integrales.html): propuesta combinada de tecnología, datos y publicidad digital.
+- [Soluciones](https://www.datavantex-agencia.com/#servicios): formatos web, posicionamiento y publicidad.
+- [Soluciones integrales](https://www.datavantex-agencia.com/): propuesta combinada de tecnología, datos y publicidad digital.
 
 ## Servicios
 
-- [Desarrollo web](https://www.datavantex-agencia.com/desarrollo-web.html): landing pages, sitios institucionales, catálogos, ecommerce y SEO técnico.
-- [Sistemas comerciales](https://www.datavantex-agencia.com/sistemas-comerciales.html): CRM, gestión de leads, tableros de ventas y software comercial a medida.
-- [Automatización e IA](https://www.datavantex-agencia.com/automatizacion-ia.html): automatización de procesos, integraciones y uso aplicado de inteligencia artificial.
-- [Datos y dashboards](https://www.datavantex-agencia.com/datos-dashboards.html): Power BI, Looker Studio, consolidación de datos y analítica.
-- [Paid Media](https://www.datavantex-agencia.com/paid-media.html): campañas en Meta Ads y Google Ads.
+- [Desarrollo web](https://www.datavantex-agencia.com/#servicios): landing pages, sitios institucionales, catálogos, ecommerce y SEO técnico.
+- [Sistemas comerciales](https://www.datavantex-agencia.com/#sistemas-comerciales): CRM, gestión de leads, tableros de ventas y software comercial a medida.
+- [Automatización e IA](https://www.datavantex-agencia.com/#automatizacion-ia): automatización de procesos, integraciones y uso aplicado de inteligencia artificial.
+- [Datos y dashboards](https://www.datavantex-agencia.com/#datos-dashboards): Power BI, Looker Studio, consolidación de datos y analítica.
+- [Paid Media](https://www.datavantex-agencia.com/#publicidad-digital): campañas en Meta Ads y Google Ads.
 
 ## Empresa y contacto
 
-- [Equipo](https://www.datavantex-agencia.com/about.html): Kevin Luna, fundador y CEO, y Antonella Delfino, especialista en Paid Media.
+- [Equipo](https://www.datavantex-agencia.com/#equipo): información institucional y ubicación.
 - [Contacto](https://www.datavantex-agencia.com/contact.html): formulario, WhatsApp y correo comercial.
 
 ## Proyectos publicados
+
+[Portfolio oficial](https://www.datavantex-agencia.com/trabajos.html)
 
 Proyectos incluidos en el portfolio del sitio (la disponibilidad de los enlaces externos puede variar):
 
@@ -43,7 +45,7 @@ Proyectos incluidos en el portfolio del sitio (la disponibilidad de los enlaces 
 - Dirección: Pueyrredón 440, L6300 Santa Rosa, La Pampa, Argentina.
 - Coordenadas: -36.6167744, -64.2755945.
 - Email: info@datavantex-agencia.com
-- Teléfono: +54 2954 217949
+- Teléfono: +54 9 2954 217949
 - Idioma: español.
 - LinkedIn del fundador: https://www.linkedin.com/in/kevin-luna-63bab512b/
 - Instagram: https://www.instagram.com/datavantex/
